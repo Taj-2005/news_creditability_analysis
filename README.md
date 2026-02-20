@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📰News Credibility Classification System
+# News Credibility Classification System
 
 ### Intelligent Misinformation Detection via Classical NLP & Machine Learning
 
