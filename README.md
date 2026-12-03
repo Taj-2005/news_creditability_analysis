@@ -416,7 +416,7 @@ cp .env.example .env
 | Variable | Required | Description |
 |----------|----------|-------------|
 | `GROQ_API_KEY` | **Yes** (for LLM output) | Secret key from Groq Console |
-| `GROQ_MODEL` | No | Chat model ID; defaults to `llama-3.1-8b-instant` |
+| `GROQ_MODEL` | No | Chat model ID; defaults to `openai/gpt-oss-120b` |
 
 **Graceful degradation without a key:** `plan_queries` falls back to text-window queries; `verify` returns deterministic `unknown` entries (with `llm_error` set); `report` still populates all structured fields, though `llm_summary` may be `null`.
 

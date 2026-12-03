@@ -6,7 +6,7 @@ Primary backend is **Groq**. Optional backend is **Gemini** via ``google-generat
 Configuration via environment variables:
 
 - ``GROQ_API_KEY`` (required for live calls): API key from https://console.groq.com/
-- ``GROQ_MODEL`` (optional): chat model id, default ``llama-3.1-8b-instant``
+- ``GROQ_MODEL`` (optional): chat model id, default ``openai/gpt-oss-120b``
 - ``LLM_PROVIDER`` (optional): ``auto`` (default), ``groq``, or ``gemini``
 - ``GEMINI_API_KEY`` / ``GEMINI_MODEL`` (optional): Gemini configuration
 
@@ -43,7 +43,7 @@ def _maybe_load_dotenv() -> None:
     _DOTENV_LOADED = True
 
 
-DEFAULT_GROQ_MODEL = "llama-3.1-8b-instant"
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
 DEFAULT_GEMINI_MODEL = "gemini-1.5-flash"
 
 
